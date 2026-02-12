@@ -14,7 +14,7 @@ return new class extends Migration
         Schema::create('tasks', function (Blueprint $table) {
             $table->id();
             $table->string("title", 255);
-            $table->text("description");
+            $table->text("description")->nullable();
             $table->enum("status", ["backlog", "in_progress", "completed"]);
             $table->timestamps();
         });
